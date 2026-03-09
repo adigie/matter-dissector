@@ -64,12 +64,12 @@ using namespace matter;
 #endif
 
 extern "C" {
-// Targets Wireshark version 4.4
+// Targets Wireshark version 4.6
 WS_DLL_PUBLIC const int plugin_want_major = 4;
-WS_DLL_PUBLIC const int plugin_want_minor = 4;
+WS_DLL_PUBLIC const int plugin_want_minor = 6;
 
 WS_DLL_PUBLIC const gchar plugin_version[] = PLUGIN_VERSION;
-WS_DLL_PUBLIC const gchar plugin_release[] = "4.4";
+WS_DLL_PUBLIC const gchar plugin_release[] = "4.6";
 WS_DLL_PUBLIC void plugin_register(void);
 }
 

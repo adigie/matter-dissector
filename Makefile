@@ -103,8 +103,8 @@ tests/test-packet-matter-decrypt.exe: tests/test-packet-matter-decrypt.o packet-
 
 
 install : $(PLUGIN_OUT)
-	mkdir -p ~/.local/lib/wireshark/plugins/4.4/epan
-	cp $(PLUGIN_OUT) ~/.local/lib/wireshark/plugins/4.4/epan
+	mkdir -p ~/.local/lib/wireshark/plugins/4.6/epan
+	cp $(PLUGIN_OUT) ~/.local/lib/wireshark/plugins/4.6/epan
 
 test : install
 	WIRESHARK_RUN_FROM_BUILD_DIRECTORY=1 $(WIRESHARK_BUILD_DIR)/run/wireshark $(TEST_INPUT)
